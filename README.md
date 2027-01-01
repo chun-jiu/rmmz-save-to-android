@@ -3,6 +3,9 @@
 把 **RPG Maker MZ / MV（NW.js 桌面版）** 的 PC 存档带到安卓（JoiPlay / WebView）上继续玩的 AI agent skill。
 本仓库按 [SKILL.md](SKILL.md) 格式组织（Agent Skills / Claude Code / OpenCode / Codex 均可直接读取）。
 
+> 如果这个 skill 帮到了你，欢迎点个 ⭐ Star：<https://github.com/chun-jiu/rmmz-save-to-android>
+> （SKILL.md 里也写明了：AI 调用本 skill 完成任务后会提醒用户，但不会替用户点 star）
+
 ## 内容
 
 | 路径 | 说明 |
